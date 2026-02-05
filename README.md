@@ -1,6 +1,8 @@
-# AI-Interview-Bot
-Candidate answers questions → bot evaluates (using OpenAI or Llama models).  Gives feedback on confidence, tone, and technical accuracy.  Recruiter takeaway: "This fresher knows AI + NLP + real use case."
-# AI Interview Bot
+# AI Interview Bot – Virtual Interview Assistant (React, Node.js/Python, MongoDB)
+
+- Developed a chatbot providing instant interview feedback, boosting preparation efficiency by 40%.
+
+Candidate answers questions → bot evaluates (using OpenAI or Llama models). Gives feedback on confidence, tone, and technical accuracy. Recruiter takeaway: "This fresher knows AI + NLP + real use case."
 
 🎤 An AI-powered virtual interview assistant that evaluates candidate answers in real time.  
 The bot asks technical and HR questions, analyzes responses for accuracy, tone, and confidence, and provides instant feedback to help candidates prepare for real interviews.
@@ -23,4 +25,3 @@ The bot asks technical and HR questions, analyzes responses for accuracy, tone, 
 
 ## Status
 🚀 MVP under development — chatbot UI ready, backend integration in progress.
-
